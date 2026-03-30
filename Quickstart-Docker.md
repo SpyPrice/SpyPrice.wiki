@@ -6,6 +6,11 @@
 
 - Docker + Docker Compose
 
+## Доп. документация внутри кода
+
+- Backend: `backend/README.md`
+- ETL: `etl/README.md` (важно для DNS/Playwright и первого запуска профиля)
+
 ## 1) Подготовить `.env`
 
 Скопируйте пример:
