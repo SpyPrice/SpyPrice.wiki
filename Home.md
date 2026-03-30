@@ -34,4 +34,3 @@
   - `docs/7. Technical Documentation/API.md`, `Database.md`, `Parser Architecture.md`, `Contracts.md`.
 
 Рекомендация: считать источником истины для поведения сервиса **код + OpenAPI `/docs`** (когда backend поднят), а контрактные страницы Wiki синхронизировать по мере реализации.
-
