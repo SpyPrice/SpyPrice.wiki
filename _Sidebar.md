@@ -4,6 +4,7 @@
 - [[Requirements-and-Scope]]
 - [[Quickstart-Docker]]
 - [[Architecture-Overview]]
+- [[Structure]]
 - [[API]]
 - [[Database]]
 - [[ETL-Parsers]]
@@ -11,4 +12,3 @@
 - [[Images-and-Assets]]
 - [[Runbook]]
 - [[Project-Management]]
-
